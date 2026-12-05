@@ -162,13 +162,13 @@ export function renderWebManifest(hostHeader) {
   return JSON.stringify(
     {
       name,
-      short_name: name,
+      short_name: "GoZayaan CX",   // ← ছোট নাম
       id: "/",
       start_url: "/",
       scope: "/",
       display: "standalone",
-      background_color: "#000000",
-      theme_color: "#000000",
+      background_color: "#0E2A52",  // ← আপনার brand color
+      theme_color: "#0E2A52",
       icons: [
         {
           src: "/__grok/icon-180.png",
